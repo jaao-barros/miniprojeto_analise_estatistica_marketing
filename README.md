@@ -1,26 +1,10 @@
-# 📊 Análise Estatística de Dados com NumPy para Marketing
+# Análise Estatística de Dados com NumPy para Marketing
 
 > Projeto didático de análise estatística aplicada ao contexto de e-commerce, utilizando Python e NumPy para explorar padrões de comportamento de usuários e gerar insights de marketing.
 
 ---
 
-## 📋 Índice
-
-- [Contexto](#contexto)
-- [Problema de Negócio](#problema-de-negócio)
-- [Objetivo](#objetivo)
-- [Perguntas-Chave](#perguntas-chave)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Estrutura do Projeto](#estrutura-do-projeto)
-- [Dataset](#dataset)
-- [Metodologia](#metodologia)
-- [Resultados Esperados](#resultados-esperados)
-- [Como Executar](#como-executar)
-
----
-
-## 🏢 Contexto
-
+## Contexto
 Uma plataforma de **e-commerce** coleta um volume significativo de dados sobre a interação dos usuários com o site, incluindo:
 
 - Número de **visitas** ao site
@@ -32,7 +16,7 @@ No entanto, esses dados estavam sendo **subutilizados**. As decisões sobre camp
 
 ---
 
-## ❗ Problema de Negócio
+## Problema de Negócio
 
 A empresa enfrenta o desafio de compreender profundamente os padrões que **diferenciam clientes de alto valor** dos visitantes que abandonam o site sem comprar. Essa falta de clareza resulta em:
 
@@ -81,13 +65,13 @@ A análise foi estruturada para responder às seguintes perguntas críticas de n
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
-📦 analise-estatistica-marketing/
-├── 📓 def_problema.ipynb     # Definição do problema de negócio
-├── 📓 inicio.ipynb           # Análise estatística e geração de insights
-└── 📄 README.md              # Documentação do projeto
+ analise-estatistica-marketing/
+├──  def_problema.ipynb     # Definição do problema de negócio
+├──  inicio.ipynb           # Análise estatística e geração de insights
+└──  README.md              # Documentação do projeto
 ```
 
 ### Descrição dos Notebooks
