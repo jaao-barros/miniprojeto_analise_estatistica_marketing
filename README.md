@@ -1,6 +1,8 @@
 # Análise Estatística de Dados com NumPy para Marketing
 
 > Projeto didático de análise estatística aplicada ao contexto de e-commerce, utilizando Python e NumPy para explorar padrões de comportamento de usuários e gerar insights de marketing.
+>
+> Projeto de estudo baseado em curso da Data Science Academy (DSA).
 
 ---
 
@@ -41,12 +43,12 @@ Utilizar **análise estatística** dos dados de navegação e compra para:
 
 ## Perguntas-Chave
 
-A análise foi estruturada para responder às seguintes perguntas críticas de negócio:
+A análise foi estruturada em quatro perguntas de negócio. **A pergunta 1 está respondida; as perguntas 2 a 4 são os próximos passos.**
 
-1. Qual é o **perfil médio** do usuário em termos de visitas, tempo de navegação e ticket médio?
-2. Quais são as **características dos clientes de "Alto Valor"**? Eles visitam mais? Navegam por mais tempo?
-3. Qual é o **comportamento dos usuários que não compram**? Onde está a oportunidade de conversão?
-4. Existe **correlação estatística** entre tempo no site, itens no carrinho e valor final da compra?
+1. ✅ Qual é o **perfil médio** do usuário em termos de visitas, tempo de navegação e ticket médio?
+2. 🔜 Quais são as **características dos clientes de "Alto Valor"**? Eles visitam mais? Navegam por mais tempo?
+3. 🔜 Qual é o **comportamento dos usuários que não compram**? Onde está a oportunidade de conversão?
+4. 🔜 Existe **correlação estatística** entre tempo no site, itens no carrinho e valor final da compra?
 
 ---
 
@@ -156,9 +158,9 @@ A partir dos dados gerados, o perfil médio do usuário é:
 
 ---
 
-## Resultados Esperados
+## Próximos Passos
 
-Ao final do projeto, espera-se obter um relatório de análise estatística que permita:
+Com as perguntas 2 a 4 respondidas, a análise deve permitir:
 
 ### Segmentação Aprimorada
 Criação de pelo menos dois segmentos de clientes:
